@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RIVAN STORE</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#0d1117;
+    color:#fff;
+}
+
+header{
+    background:#161b22;
+    padding:20px;
+    text-align:center;
+    border-bottom:2px solid #00ff99;
+}
+
+header h1{
+    color:#00ff99;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+
+.card{
+    background:#161b22;
+    border:1px solid #30363d;
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:20px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    border-color:#00ff99;
+}
+
+.title{
+    color:#00ff99;
+    margin-bottom:10px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+
+.item{
+    background:#21262d;
+    padding:15px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.price{
+    font-size:24px;
+    color:#00ff99;
+    margin:10px 0;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#00ff99;
+    border:none;
+    border-radius:8px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#00cc7a;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    color:#aaa;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>RIVAN STORE</h1>
+<p>Aman •Cepat & Amanah</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2 class="title">📊 Status Server</h2>
+
+<div class="grid">
+
+<div class="item">
+<h3>🟢 Status</h3>
+<p>ONLINE</p>
+</div>
+
+<div class="item">
+<h3>🌍 NEGARA</h3>
+<p>100+</p>
+</div>
+
+<div class="item">
+<h3>⚡ Response</h3>
+<p>< 5 Detik</p>
+</div>
+
+<div class="item">
+<h3>📦 Stock</h3>
+<p>Available</p>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<h2 class="title">HARGA PRODUK</h2>
+
+<div class="grid">
+
+<div class="item">
+<h3>NOKOS ALL NEGARA</h3>
+<div class="price">Rp5.000</div>
+<button onclick="order()">Order</button>
+</div>
+
+<div class="item">
+<h3>APLIKASI PREMIUM</h3>
+<div class="price">Mulai Rp5.000</div>
+<button onclick="order()">Order</button>
+</div>
+
+<div class="item">
+<h3>🖥️ PANEL</h3>
+<div class="price">Mulai Rp1.000</div>
+<button onclick="order()">Order</button>
+</div>
+
+<div class="item">
+<h3>🎨 DESAIN LOGO</h3>
+<div class="price">Mulai Rp2.000</div>
+<button onclick="order()">Order</button>
+</div>
+<div class="item">
+<h3>🤖 SC BOT</h3>
+<div class="price">Rp5.000</div>
+<button onclick="order()">Order</button>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<h2 class="title">📞 Hubungi Admin</h2>
+
+<button onclick="window.open('https://wa.me/6287822482295')">
+Chat WhatsApp
+</button>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 RIVAN STORE • Premium Digital Product
+</footer>
+
+<script>
+function order(){
+window.open("https://wa.me/6287822482295?text=Halo%20Admin,%20saya%20ingin%20order%20NOKOS");
+}
+</script>
+
+</body>
+</html>
